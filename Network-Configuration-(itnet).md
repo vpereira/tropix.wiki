@@ -1,6 +1,6 @@
 This page summarizes how `/etc/itnetdev` is parsed by `itnet_daemon`
 (`read_itnet_dev()` in `cmd/itnet/daemon/itnet_daemon/itnet_daemon.c`).
-Use `man itnetdev` for the official description (if available).
+Use `man itnetdev` for the official description.
 
 ## Tokenization
 
